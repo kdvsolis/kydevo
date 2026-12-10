@@ -9,6 +9,8 @@ export type Project = {
   videoId: string;
   /** Optional screenshot in /public/work, shown on the cards and video poster. */
   image?: string;
+  /** Hide from the all-projects listing while keeping the detail page available. */
+  listed?: boolean;
   live?: string;
   repo?: string;
   featured?: boolean;
@@ -17,6 +19,7 @@ export type Project = {
 export const projects: Project[] = [
   {
     slug: "breathefree",
+    image: "/work/breathefree.svg",
     title: "BreatheFree",
     kind: "Client work",
     summary: "A quit-smoking companion that installs on a phone straight from the browser.",
@@ -33,6 +36,7 @@ export const projects: Project[] = [
   },
   {
     slug: "ai-triage",
+    image: "/work/support-inbox-triage.svg",
     title: "AI email triage pipeline",
     kind: "Automation",
     summary: "An n8n workflow that uses AI to process incoming email.",
@@ -61,6 +65,7 @@ export const projects: Project[] = [
   },
   {
     slug: "fuel-route",
+    listed: false,
     title: "Fuel route optimizer API",
     kind: "Demo build",
     summary: "Plans a US road trip and picks low-cost fuel stops along the way.",

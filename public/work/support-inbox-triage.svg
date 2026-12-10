@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2560" height="1600" viewBox="0 0 2560 1600">
+  <rect width="2560" height="1600" fill="#f5f5f7"/>
+  <rect width="2560" height="106" fill="#fff"/>
+  <path d="M0 105h2560" stroke="#e5e5e8" stroke-width="2"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="58" y="28" width="48" height="48" rx="12" fill="#ea4b36"/>
+    <path d="M71 41v22m11-22v22m11-22v22" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+    <text x="124" y="62" fill="#222" font-size="31" font-weight="700">n8n</text>
+    <text x="258" y="62" fill="#50505a" font-size="26">Support Inbox Triage</text>
+    <rect x="2210" y="24" width="290" height="56" rx="13" fill="#f2f2f4"/>
+    <circle cx="2244" cy="52" r="8" fill="#43a66d"/>
+    <text x="2265" y="61" fill="#45454c" font-size="19">Workflow active</text>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="70" y="152" width="2420" height="86" rx="18" fill="#fff"/>
+    <circle cx="120" cy="195" r="20" fill="#ee4c37"/>
+    <path d="M111 185v20m9-20v20m9-20v20" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+    <text x="160" y="188" fill="#25252b" font-size="30" font-weight="700">Email arrives → classified → drafted → logged → reviewed when needed</text>
+    <text x="160" y="218" fill="#777780" font-size="18">Gmail · Groq AI · Airtable · Slack</text>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="92" y="294" width="730" height="54" rx="10" fill="#fff4e8"/>
+    <text x="118" y="330" fill="#9d602c" font-size="21" font-weight="700" letter-spacing="1.5">01  INTAKE &amp; DUPLICATE PREVENTION</text>
+    <rect x="857" y="294" width="730" height="54" rx="10" fill="#f2edff"/>
+    <text x="883" y="330" fill="#6948a5" font-size="21" font-weight="700" letter-spacing="1.5">02  AI CLASSIFY &amp; DRAFT</text>
+    <rect x="1622" y="294" width="846" height="54" rx="10" fill="#eaf4ed"/>
+    <text x="1648" y="330" fill="#438358" font-size="21" font-weight="700" letter-spacing="1.5">03  SAVE, REVIEW &amp; ALERT</text>
+  </g>
+  <g fill="none" stroke="#a8a8b0" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M410 518h35m215 0h35m215 0h35m215 0h35m215 0h35m215 0h35m215 0h35m215 0h35"/>
+    <path d="M2302 598v95h-384v34"/>
+    <path d="M1810 816h-52"/>
+    <path d="M1522 816v179"/>
+    <path d="M2025 840h360v155"/>
+  </g>
+  <g fill="#a8a8b0">
+    <path d="m445 510 12 8-12 8z"/><path d="m695 510 12 8-12 8z"/><path d="m945 510 12 8-12 8z"/>
+    <path d="m1195 510 12 8-12 8z"/><path d="m1445 510 12 8-12 8z"/><path d="m1695 510 12 8-12 8z"/>
+    <path d="m1945 510 12 8-12 8z"/><path d="m2195 510 12 8-12 8z"/>
+    <path d="m1746 808 12 8-12 8z"/><path d="m1910 727 8 12 8-12z"/>
+    <path d="m1507 987 8 12 8-12z"/><path d="m2377 987 8 12 8-12z"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <g>
+      <rect x="195" y="438" width="215" height="160" rx="16" fill="#fff" stroke="#edb169" stroke-width="3"/>
+      <rect x="195" y="438" width="215" height="12" rx="6" fill="#ed9e48"/>
+      <circle cx="226" cy="480" r="15" fill="#ed9e48"/>
+      <text x="253" y="487" fill="#33333a" font-size="15" font-weight="700">Gmail Trigger</text>
+      <text x="220" y="532" fill="#777780" font-size="15">New customer email</text>
+      <text x="220" y="562" fill="#9999a0" font-size="13">INBOX · every minute</text>
+    </g>
+    <g>
+      <rect x="445" y="438" width="215" height="160" rx="16" fill="#fff" stroke="#8c8c95" stroke-width="3"/>
+      <rect x="445" y="438" width="215" height="12" rx="6" fill="#787882"/>
+      <circle cx="476" cy="480" r="15" fill="#787882"/>
+      <text x="503" y="487" fill="#33333a" font-size="15" font-weight="700">Normalize Email</text>
+      <text x="470" y="532" fill="#777780" font-size="15">Clean sender, subject</text>
+      <text x="470" y="562" fill="#777780" font-size="15">and message body</text>
+    </g>
+    <g>
+      <rect x="695" y="438" width="215" height="160" rx="16" fill="#fff" stroke="#29a98a" stroke-width="3"/>
+      <rect x="695" y="438" width="215" height="12" rx="6" fill="#29a98a"/>
+      <circle cx="726" cy="480" r="15" fill="#29a98a"/>
+      <text x="753" y="487" fill="#33333a" font-size="15" font-weight="700">Check Duplicate</text>
+      <text x="720" y="532" fill="#777780" font-size="15">Find Message ID</text>
+      <text x="720" y="562" fill="#777780" font-size="15">in Airtable</text>
+    </g>
+    <g>
+      <rect x="945" y="438" width="215" height="160" rx="16" fill="#fff" stroke="#8c8c95" stroke-width="3"/>
+      <rect x="945" y="438" width="215" height="12" rx="6" fill="#787882"/>
+      <circle cx="976" cy="480" r="15" fill="#787882"/>
+      <text x="1003" y="487" fill="#33333a" font-size="15" font-weight="700">Remove Duplicates</text>
+      <text x="970" y="532" fill="#777780" font-size="15">Pass only new emails</text>
+      <text x="970" y="562" fill="#777780" font-size="15">to the AI steps</text>
+    </g>
+    <g>
+      <rect x="1195" y="438" width="215" height="160" rx="16" fill="#fff" stroke="#9473d4" stroke-width="3"/>
+      <rect x="1195" y="438" width="215" height="12" rx="6" fill="#9473d4"/>
+      <circle cx="1226" cy="480" r="15" fill="#9473d4"/>
+      <text x="1253" y="487" fill="#33333a" font-size="15" font-weight="700">Config</text>
+      <text x="1220" y="532" fill="#777780" font-size="15">Model · prompts</text>
+      <text x="1220" y="562" fill="#777780" font-size="15">confidence threshold</text>
+    </g>
+    <g>
+      <rect x="1445" y="438" width="215" height="160" rx="16" fill="#fff" stroke="#9473d4" stroke-width="3"/>
+      <rect x="1445" y="438" width="215" height="12" rx="6" fill="#9473d4"/>
+      <circle cx="1476" cy="480" r="15" fill="#9473d4"/>
+      <text x="1503" y="487" fill="#33333a" font-size="15" font-weight="700">AI Classify</text>
+      <text x="1470" y="532" fill="#777780" font-size="15">Groq assigns category</text>
+      <text x="1470" y="562" fill="#777780" font-size="15">and confidence</text>
+    </g>
+    <g>
+      <rect x="1695" y="438" width="215" height="160" rx="16" fill="#fff" stroke="#8c8c95" stroke-width="3"/>
+      <rect x="1695" y="438" width="215" height="12" rx="6" fill="#787882"/>
+      <circle cx="1726" cy="480" r="15" fill="#787882"/>
+      <text x="1753" y="487" fill="#33333a" font-size="15" font-weight="700">Parse Classification</text>
+      <text x="1720" y="532" fill="#777780" font-size="15">Validate result</text>
+      <text x="1720" y="562" fill="#777780" font-size="15">safe review fallback</text>
+    </g>
+    <g>
+      <rect x="1945" y="438" width="215" height="160" rx="16" fill="#fff" stroke="#9473d4" stroke-width="3"/>
+      <rect x="1945" y="438" width="215" height="12" rx="6" fill="#9473d4"/>
+      <circle cx="1976" cy="480" r="15" fill="#9473d4"/>
+      <text x="2003" y="487" fill="#33333a" font-size="15" font-weight="700">AI Draft Reply</text>
+      <text x="1970" y="532" fill="#777780" font-size="15">Draft a response</text>
+      <text x="1970" y="562" fill="#777780" font-size="15">for human review</text>
+    </g>
+    <g>
+      <rect x="2195" y="438" width="215" height="160" rx="16" fill="#fff" stroke="#8c8c95" stroke-width="3"/>
+      <rect x="2195" y="438" width="215" height="12" rx="6" fill="#787882"/>
+      <circle cx="2226" cy="480" r="15" fill="#787882"/>
+      <text x="2253" y="487" fill="#33333a" font-size="15" font-weight="700">Build Record</text>
+      <text x="2220" y="532" fill="#777780" font-size="15">Set status and</text>
+      <text x="2220" y="562" fill="#777780" font-size="15">review reasons</text>
+    </g>
+    <g>
+      <rect x="1810" y="736" width="215" height="160" rx="16" fill="#fff" stroke="#29a98a" stroke-width="3"/>
+      <rect x="1810" y="736" width="215" height="12" rx="6" fill="#29a98a"/>
+      <circle cx="1841" cy="778" r="15" fill="#29a98a"/>
+      <text x="1868" y="785" fill="#33333a" font-size="15" font-weight="700">Save to Airtable</text>
+      <text x="1835" y="830" fill="#777780" font-size="15">Log message, category</text>
+      <text x="1835" y="860" fill="#777780" font-size="15">draft and status</text>
+    </g>
+    <g>
+      <path d="M1640 726 1758 816l-118 90-118-90z" fill="#fff" stroke="#e2a53e" stroke-width="3"/>
+      <text x="1640" y="807" text-anchor="middle" fill="#59401e" font-size="16" font-weight="700">Needs</text>
+      <text x="1640" y="832" text-anchor="middle" fill="#59401e" font-size="16" font-weight="700">review?</text>
+    </g>
+    <g>
+      <rect x="1390" y="1010" width="250" height="145" rx="16" fill="#fff" stroke="#e2a53e" stroke-width="3"/>
+      <rect x="1390" y="1010" width="250" height="12" rx="6" fill="#e2a53e"/>
+      <circle cx="1421" cy="1050" r="15" fill="#e2a53e"/>
+      <text x="1448" y="1057" fill="#33333a" font-size="19" font-weight="700">Notify - Review</text>
+      <text x="1415" y="1098" fill="#777780" font-size="16">Slack alert for</text>
+      <text x="1415" y="1125" fill="#777780" font-size="16">human follow-up</text>
+    </g>
+    <g>
+      <rect x="2260" y="1010" width="250" height="145" rx="16" fill="#fff" stroke="#e2a53e" stroke-width="3"/>
+      <rect x="2260" y="1010" width="250" height="12" rx="6" fill="#e2a53e"/>
+      <circle cx="2291" cy="1050" r="15" fill="#e2a53e"/>
+      <text x="2318" y="1057" fill="#33333a" font-size="18" font-weight="700">Notify - Save Failed</text>
+      <text x="2285" y="1098" fill="#777780" font-size="16">Slack alert if Airtable</text>
+      <text x="2285" y="1125" fill="#777780" font-size="16">cannot save the email</text>
+    </g>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#777780" font-size="17">
+    <text x="1425" y="966">If true</text>
+    <text x="250" y="1250" font-size="20" font-weight="700" fill="#55555d">Classification</text>
+    <text x="250" y="1285">Billing · Access · Scheduling</text>
+    <text x="250" y="1315">Technical Support · General Question</text>
+    <text x="250" y="1345">Refund Request</text>
+    <text x="1080" y="1250" font-size="20" font-weight="700" fill="#55555d">Review checks</text>
+    <text x="1080" y="1285">Low confidence · refund · AI flag</text>
+    <text x="1080" y="1315">AI error · reply draft failure</text>
+    <text x="1080" y="1345">Uncertain emails go to a person</text>
+  </g>
+  <rect x="70" y="1455" width="2420" height="1" fill="#dedee2"/>
+  <text x="88" y="1500" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#888890">Support Inbox Triage · Gmail → Groq → Airtable + Slack</text>
+</svg>

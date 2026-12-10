@@ -10,7 +10,7 @@ export default function Work() {
   return (
     <>
       <PageIntro title="Work" text="Client work, automations and demo builds, each with a video walkthrough." />
-      <div className="wrap page-end"><ProjectList items={projects} /></div>
+      <div className="wrap page-end"><ProjectList items={projects.filter((project) => project.listed !== false)} /></div>
       <CtaBand />
     </>
   );

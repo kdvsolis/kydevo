@@ -16,7 +16,7 @@ Next.js (App Router) and TypeScript. All pages are static, with no database or A
     src/components/  cards/ (StatCard, ServiceCard, ProjectCard), sections/, layout/, ui/
     src/app/         pages: /, /services, /work, /work/[slug], /about, /contact
 
-To add a project, add one object to `src/data/projects.ts`. Its page and card are generated.
+To add a project, add one object to `src/data/projects.ts`. Its page and card are generated. Set `listed: false` to keep its detail page but hide it from `/work`.
 
 ## Check before going live
 - The promises in `src/data/content.ts` (free first call, written quote, code ownership, support) are drafts. Keep only what you will honour.
