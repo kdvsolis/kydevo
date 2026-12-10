@@ -7,6 +7,8 @@ export type Project = {
   highlights: string[];
   stack: string[];
   videoId: string;
+  /** Optional screenshot in /public/work, shown on the cards and video poster. */
+  image?: string;
   live?: string;
   repo?: string;
   featured?: boolean;
@@ -42,6 +44,7 @@ export const projects: Project[] = [
   },
   {
     slug: "splitwell",
+    image: "/work/splitwell.png",
     title: "Splitwell multiplayer Tetris",
     kind: "Demo build",
     summary: "A live two-player Tetris-style game where both players compete in real time from a shared link.",

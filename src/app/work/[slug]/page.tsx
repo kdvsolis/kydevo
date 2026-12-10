@@ -24,7 +24,7 @@ export default async function ProjectPage({ params }: Props) {
     <>
       <PageIntro title={project.title} text={project.summary} />
       <div className="wrap detail">
-        <VideoEmbed id={project.videoId} title={`${project.title} walkthrough`} />
+        <VideoEmbed id={project.videoId} image={project.image} title={`${project.title} walkthrough`} />
         <div>
           <p className="kind">{project.kind}</p>
           <h2>What it does</h2>

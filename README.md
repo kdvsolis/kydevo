@@ -23,3 +23,6 @@ To add a project, add one object to `src/data/projects.ts`. Its page and card ar
 - Confirm every Loom video plays for a signed-out visitor.
 - Confirm BreatheFree is happy to be named as a client.
 - A business website normally needs a legal notice (aviso legal) and privacy page.
+
+## Screenshots
+Put an image (16:10 works best) in `public/work/` and set `image` on the project in `src/data/projects.ts`.
