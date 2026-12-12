@@ -22,7 +22,7 @@ export const site = {
     { display: "+34 661 166 853", number: "34661166853" },
   ],
   chatMessage: "Hi Kydo, I'd like to ask about a project.",
-  introVideo: "https://www.loom.com/share/763e882687a34b54a34787135507fdff",
+  introVideo: "https://www.loom.com/share/a5fe9b8c33064e168dc110079af76992",
   nav: [
     { href: "/services", label: "Services" },
     { href: "/work", label: "Work" },
