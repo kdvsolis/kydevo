@@ -44,7 +44,7 @@ export function createOgImage() {
             Your product, shipped end to end.
           </div>
           <div style={{ display: "flex", fontSize: 28, lineHeight: 1.35, color: "#d9d0c3", maxWidth: 820 }}>
-            Web, mobile, AI, and backend for founders. Kyle Solis, Alicante.
+            Web, mobile, AI, and backend for founders. Kydo Solis, Alicante.
           </div>
         </div>
       </div>

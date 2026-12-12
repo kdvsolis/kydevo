@@ -6,7 +6,7 @@ import { Section } from "@/components/ui/Section";
 
 export const metadata: Metadata = {
   title: "Contact",
-  description: "Start a project with Kyle Solis. WhatsApp, Viber, or email. The first conversation is free.",
+  description: "Start a project with Kydo Solis. WhatsApp, Viber, or email. The first conversation is free.",
   alternates: { canonical: "/contact" },
 };
 

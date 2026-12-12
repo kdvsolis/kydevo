@@ -8,7 +8,7 @@ import { site } from "@/data/site";
 
 export const metadata: Metadata = {
   title: "About",
-  description: "Kyle Dominic V. Solis is a senior engineer in Alicante with 13+ years shipping web, mobile, backend, AI, and embedded products for international clients.",
+  description: "Kydo Solis is a senior engineer in Alicante with 13+ years shipping web, mobile, backend, AI, and embedded products for international clients.",
   alternates: { canonical: "/about" },
 };
 

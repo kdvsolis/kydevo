@@ -25,7 +25,7 @@ export default function Home() {
             <p className="eyebrow">Kydevo · {site.location}</p>
             <h1>Your product, <em>shipped</em> end to end.</h1>
             <p className="lead">
-              I&apos;m Kyle Solis. I scope, build, and launch web products, mobile apps, AI, backends, and connected devices.
+              I&apos;m Kydo Solis. I scope, build, and launch web products, mobile apps, AI, backends, and connected devices.
               You work with me directly, from the first call to the day it goes live, in plain language.
             </p>
             <p className="range">{industries.join(" · ")}</p>
