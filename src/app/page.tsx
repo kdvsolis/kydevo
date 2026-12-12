@@ -22,7 +22,7 @@ export default function Home() {
       <section className="hero">
         <div className="wrap hero-grid">
           <div className="hero-copy">
-            <p className="eyebrow">Kydevo · {site.location}</p>
+            <p className="eyebrow">Kydevo · Remote</p>
             <h1>Your product, <em>shipped</em> end to end.</h1>
             <p className="lead">
               I&apos;m Kydo Solis. I scope, build, and launch web products, mobile apps, AI, backends, and connected devices.

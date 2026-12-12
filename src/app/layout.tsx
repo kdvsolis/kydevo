@@ -67,11 +67,6 @@ const jsonLd = {
     url: site.url,
     email: site.email,
     sameAs: [site.links.linkedin, site.links.github],
-    address: {
-      "@type": "PostalAddress",
-      addressLocality: "Alicante",
-      addressCountry: "ES",
-    },
   },
   contactPoint: site.phones.map((phone) => ({
     "@type": "ContactPoint",

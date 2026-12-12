@@ -4,12 +4,11 @@ export const site = {
   person: "Kydo Solis",
   fullName: "Kydo Solis",
   role: "Senior full-stack and systems engineer",
-  location: "Alicante, Spain",
   email: "kdvsolis@gmail.com",
   // Set NEXT_PUBLIC_SITE_URL in Vercel if you add a custom domain.
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://kydevo.vercel.app",
   description:
-    "Kydo Solis designs, builds, and ships web products, mobile apps, AI, and backends for founders. Thirteen years with international clients. Based in Alicante.",
+    "Kydo Solis designs, builds, and ships web products, mobile apps, AI, and backends for founders. Thirteen years with international clients. Works remotely.",
   links: {
     github: "https://github.com/kdvsolis",
     linkedin: "https://linkedin.com/in/kydosolis",

@@ -7,7 +7,7 @@ export function Footer() {
       <div className="wrap footer-grid">
         <div className="footer-brand-block">
           <p className="footer-brand">{site.name}</p>
-          <p>{site.fullName}, {site.role.toLowerCase()}. Working remotely from {site.location}.</p>
+          <p>{site.fullName}, {site.role.toLowerCase()}. Works remotely with clients worldwide.</p>
         </div>
         <div>
           <p className="footer-label">Pages</p>
