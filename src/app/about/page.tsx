@@ -26,7 +26,7 @@ export default function About() {
           <p>I&apos;m {site.fullName}, a {site.role.toLowerCase()}. I work remotely with clients worldwide.</p>
           <p>For 13 years the shape of the work has been the same: understand what the business needs, design the system, build it, and put it in production. That has meant web platforms, mobile apps, APIs, and firmware on real devices.</p>
           <p>A lot of that work sits inside client systems I cannot put a public logo on. The walkthroughs are there so you can watch working software instead of taking my word for it. Where a product can be named, it is named: FitRewards, the Virbac Japan store, and BreatheFree.</p>
-          <p>You do not need to be technical. I work in English.</p>
+          <p>You do not need to be technical.</p>
           <p>The thirteen years include senior product work at Virtue Vision, client delivery across retail, aviation, e-commerce, and logistics, technical management of firmware and companion apps, and an earlier stretch at Nokia. The résumé has the dates.</p>
           <div className="actions">
             <Button href={site.links.resume} variant="ghost">Read my résumé</Button>
