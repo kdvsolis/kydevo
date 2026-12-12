@@ -5,22 +5,22 @@ import { site } from "@/data/site";
 export function ContactPanel() {
   return (
     <div className="panel">
-      <h2>Message me directly</h2>
-      <p className="muted">Chat is the quickest way to reach me.</p>
+      <h2>Start a conversation</h2>
+      <p className="muted">WhatsApp and Viber are the fastest. Both numbers reach me.</p>
       <ul className="phones">
-        {site.phones.map((p) => (
-          <li key={p.number}>
-            <span>{p.display}</span>
-            <a className="btn btn-whatsapp" href={`https://wa.me/${p.number}?text=${encodeURIComponent(site.chatMessage)}`} target="_blank" rel="noopener noreferrer" aria-label={`WhatsApp ${p.display}`}>WhatsApp</a>
-            <a className="btn btn-viber" href={`viber://chat?number=%2B${p.number}`} aria-label={`Viber ${p.display}`}>Viber</a>
+        {site.phones.map((phone) => (
+          <li key={phone.number}>
+            <a className="phone-link" href={`tel:+${phone.number}`}>{phone.display}</a>
+            <a className="btn btn-whatsapp" href={`https://wa.me/${phone.number}?text=${encodeURIComponent(site.chatMessage)}`} target="_blank" rel="noopener noreferrer" aria-label={`WhatsApp ${phone.display}`}>WhatsApp</a>
+            <a className="btn btn-viber" href={`viber://chat?number=%2B${phone.number}`} aria-label={`Viber ${phone.display}`}>Viber</a>
           </li>
         ))}
       </ul>
-      <h3>Or send an email</h3>
+      <h3>Or write it down</h3>
       <p className="muted">One click opens a draft already addressed to me.</p>
       <div className="mail-buttons">
-        {mailProviders.map((p) => (
-          <a key={p.name} className="btn btn-ghost" href={p.url} target="_blank" rel="noopener noreferrer">{p.name}</a>
+        {mailProviders.map((provider) => (
+          <a key={provider.name} className="btn btn-ghost" href={provider.url} target="_blank" rel="noopener noreferrer">{provider.name}</a>
         ))}
       </div>
       <CopyEmail />

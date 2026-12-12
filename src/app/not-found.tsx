@@ -4,8 +4,8 @@ import { PageIntro } from "@/components/ui/PageIntro";
 export default function NotFound() {
   return (
     <>
-      <PageIntro title="Page not found" text="That address does not match any page here." />
-      <div className="wrap page-end"><Button href="/">Go to the home page</Button></div>
+      <PageIntro eyebrow="404" title="That page is not here." text="The address does not match anything on this site." />
+      <div className="wrap page-end"><Button href="/">Back to the homepage</Button></div>
     </>
   );
 }

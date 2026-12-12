@@ -7,6 +7,6 @@ export function Button({ href, children, variant = "primary" }: Props) {
   return href.startsWith("/") ? (
     <Link href={href} className={className}>{children}</Link>
   ) : (
-    <a href={href} className={className} target="_blank" rel="noreferrer">{children}</a>
+    <a href={href} className={className} target="_blank" rel="noopener noreferrer">{children}</a>
   );
 }

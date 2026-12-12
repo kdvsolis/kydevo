@@ -2,5 +2,11 @@ import { ServiceCard } from "@/components/cards/ServiceCard";
 import { services } from "@/data/services";
 
 export function ServiceGrid({ detailed }: { detailed?: boolean }) {
-  return <div className="grid">{services.map((s) => <ServiceCard key={s.slug} service={s} detailed={detailed} />)}</div>;
+  return (
+    <div className="service-grid">
+      {services.map((service, index) => (
+        <ServiceCard key={service.slug} service={service} index={index} detailed={detailed} />
+      ))}
+    </div>
+  );
 }

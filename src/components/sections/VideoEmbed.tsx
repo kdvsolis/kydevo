@@ -1,24 +1,28 @@
 "use client";
+
 import Image from "next/image";
 import { useState } from "react";
+import { loomEmbed } from "@/lib/loom";
 
-// The Loom player loads only after a click, so pages stay fast and set no third-party cookies before that.
-export function VideoEmbed({ id, title, image }: { id: string; title: string; image?: string }) {
+// The Loom player loads only after a click, so the page stays fast.
+export function VideoEmbed({ shareUrl, title, image, label = "Play walkthrough" }: { shareUrl: string; title: string; image?: string; label?: string }) {
   const [playing, setPlaying] = useState(false);
   return (
-    <figure className="video">
+    <figure className="video" id="walkthrough">
       <div className="video-frame">
         {playing ? (
-          <iframe src={`https://www.loom.com/embed/${id}?autoplay=1`} title={title} allow="autoplay; fullscreen" allowFullScreen />
+          <iframe src={loomEmbed(shareUrl)} title={title} allow="autoplay; fullscreen; picture-in-picture" allowFullScreen />
         ) : (
           <>
-            {image && <Image src={image} alt="" fill sizes="(max-width: 820px) 100vw, 640px" />}
-            <button type="button" onClick={() => setPlaying(true)} aria-label={`Play ${title}`}><span>Play video</span></button>
+            {image && <Image src={image} alt="" fill sizes="(max-width: 860px) 100vw, 680px" />}
+            <button type="button" onClick={() => setPlaying(true)}>
+              <span>{label}</span>
+            </button>
           </>
         )}
       </div>
       <figcaption>
-        <a href={`https://www.loom.com/share/${id}`} target="_blank" rel="noreferrer">Watch on Loom</a>
+        <a href={shareUrl} target="_blank" rel="noopener noreferrer">Open on Loom</a>
       </figcaption>
     </figure>
   );

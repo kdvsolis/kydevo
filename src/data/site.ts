@@ -3,12 +3,13 @@ export const site = {
   name: "Kydevo",
   person: "Kydo Solis",
   fullName: "Kyle Dominic V. Solis",
-  role: "Independent software developer",
+  role: "Senior full-stack and systems engineer",
+  location: "Alicante, Spain",
   email: "kdvsolis@gmail.com",
-  // Set NEXT_PUBLIC_SITE_URL in Vercel once you have a domain.
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
+  // Set NEXT_PUBLIC_SITE_URL in Vercel if you add a custom domain.
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://kydevo.vercel.app",
   description:
-    "Web apps, mobile apps, websites and automation for founders and small businesses, built by one senior developer working remotely.",
+    "Kyle Solis designs, builds, and ships web products, mobile apps, AI, and backends for founders. Thirteen years with international clients. Based in Alicante.",
   links: {
     github: "https://github.com/kdvsolis",
     linkedin: "https://linkedin.com/in/kydosolis",
@@ -21,11 +22,11 @@ export const site = {
     { display: "+34 661 166 853", number: "34661166853" },
   ],
   chatMessage: "Hi Kydo, I'd like to ask about a project.",
-  introVideoId: "763e882687a34b54a34787135507fdff",
+  introVideo: "https://www.loom.com/share/763e882687a34b54a34787135507fdff",
   nav: [
     { href: "/services", label: "Services" },
     { href: "/work", label: "Work" },
     { href: "/about", label: "About" },
-    { href: "/contact", label: "Contact" },
+    { href: "/contact", label: "Start a project" },
   ],
 } as const;

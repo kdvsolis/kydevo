@@ -6,15 +6,27 @@ import { ServiceGrid } from "@/components/sections/ServiceGrid";
 import { PageIntro } from "@/components/ui/PageIntro";
 import { Section } from "@/components/ui/Section";
 
-export const metadata: Metadata = { title: "Services" };
+export const metadata: Metadata = {
+  title: "Services",
+  description: "Web products, mobile apps, automation and AI, APIs, business sites, and connected-device software. Scoped, built, and launched by Kyle Solis.",
+  alternates: { canonical: "/services" },
+};
 
 export default function Services() {
   return (
     <>
-      <PageIntro title="Services" text="Pick the closest match. If your problem does not fit a box, describe it anyway." />
-      <div className="wrap"><ServiceGrid detailed /></div>
-      <Section title="How a project runs"><ProcessSteps /></Section>
-      <Section title="Common questions" tone="tint"><Faq /></Section>
+      <PageIntro
+        eyebrow="Services"
+        title="What I build."
+        text="Six ways founders usually hire me. If the problem does not fit a box, describe it anyway."
+      />
+      <div className="wrap page-end"><ServiceGrid detailed /></div>
+      <Section eyebrow="Process" title="How a project runs.">
+        <ProcessSteps />
+      </Section>
+      <Section eyebrow="Questions" title="Before you write." tone="tint">
+        <Faq />
+      </Section>
       <CtaBand />
     </>
   );
