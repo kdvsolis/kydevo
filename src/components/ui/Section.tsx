@@ -1,11 +1,25 @@
-type Props = { title?: string; intro?: string; tone?: "plain" | "tint" | "ink"; children: React.ReactNode };
+type Props = {
+  id?: string;
+  eyebrow?: string;
+  title?: string;
+  intro?: React.ReactNode;
+  tone?: "plain" | "tint" | "ink";
+  children: React.ReactNode;
+};
 
-export function Section({ title, intro, tone = "plain", children }: Props) {
+export function Section({ id, eyebrow, title, intro, tone = "plain", children }: Props) {
   return (
-    <section className={`section section-${tone}`}>
+    <section id={id} className={`section section-${tone}`}>
       <div className="wrap">
-        {title && <h2>{title}</h2>}
-        {intro && <p className="lead">{intro}</p>}
+        {(eyebrow || title || intro) && (
+          <div className={intro ? "section-head has-intro" : "section-head"}>
+            <div>
+              {eyebrow && <p className="eyebrow">{eyebrow}</p>}
+              {title && <h2>{title}</h2>}
+            </div>
+            {intro && <p className="lead">{intro}</p>}
+          </div>
+        )}
         <div className="section-body">{children}</div>
       </div>
     </section>

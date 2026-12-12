@@ -4,14 +4,22 @@ import { Faq } from "@/components/sections/Faq";
 import { PageIntro } from "@/components/ui/PageIntro";
 import { Section } from "@/components/ui/Section";
 
-export const metadata: Metadata = { title: "Contact" };
+export const metadata: Metadata = {
+  title: "Contact",
+  description: "Start a project with Kyle Solis. WhatsApp, Viber, or email. The first conversation is free.",
+  alternates: { canonical: "/contact" },
+};
 
 export default function Contact() {
   return (
     <>
-      <PageIntro title="Start a project" text="Chat or email, whichever is easier for you. Tell me what you need and when." />
+      <PageIntro
+        eyebrow="Contact"
+        title="Tell me what you need shipped."
+        text="The first conversation is free. WhatsApp and Viber are fastest. Email works if you would rather write the problem down."
+      />
       <div className="wrap contact page-end"><ContactPanel /></div>
-      <Section title="Common questions" tone="tint"><Faq /></Section>
+      <Section eyebrow="Questions" title="Before you write." tone="tint"><Faq /></Section>
     </>
   );
 }

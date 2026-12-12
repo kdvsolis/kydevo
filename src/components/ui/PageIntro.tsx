@@ -1,8 +1,9 @@
-export function PageIntro({ title, text }: { title: string; text: string }) {
+export function PageIntro({ eyebrow, title, text }: { eyebrow?: string; title: string; text: string }) {
   return (
-    <div className="page-intro wrap">
+    <header className="page-intro wrap">
+      {eyebrow && <p className="eyebrow">{eyebrow}</p>}
       <h1>{title}</h1>
       <p className="lead">{text}</p>
-    </div>
+    </header>
   );
 }
