@@ -8,7 +8,7 @@ import { Section } from "@/components/ui/Section";
 
 export const metadata: Metadata = {
   title: "Services",
-  description: "Web products, mobile apps, automation and AI, APIs, business sites, and connected-device software. Scoped, built, and launched by Kyle Solis.",
+  description: "Web products, mobile apps, automation and AI, APIs, business sites, and connected-device software. Scoped, built, and launched by Kydo Solis.",
   alternates: { canonical: "/services" },
 };
 

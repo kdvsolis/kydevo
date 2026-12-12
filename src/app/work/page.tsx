@@ -6,7 +6,7 @@ import { projects } from "@/data/projects";
 
 export const metadata: Metadata = {
   title: "Work",
-  description: "Walkthroughs of working software by Kyle Solis: BreatheFree, an AI triage pipeline, transaction automation, FuelRoute, PPA Tetris, FitRewards, and Virbac Japan.",
+  description: "Walkthroughs of working software by Kydo Solis: BreatheFree, an AI triage pipeline, transaction automation, FuelRoute, PPA Tetris, FitRewards, and Virbac Japan.",
   alternates: { canonical: "/work" },
 };
 
