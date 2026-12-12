@@ -38,7 +38,7 @@ export function Footer() {
       </div>
       <div className="wrap footer-base">
         <p>© {new Date().getFullYear()} {site.name}</p>
-        <p>English and Filipino · Remote</p>
+        <p>Remote</p>
       </div>
     </footer>
   );

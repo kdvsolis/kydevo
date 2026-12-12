@@ -72,7 +72,7 @@ const jsonLd = {
     "@type": "ContactPoint",
     telephone: `+${phone.number}`,
     contactType: "sales",
-    availableLanguage: ["English", "Filipino"],
+    availableLanguage: ["English"],
   })),
   makesOffer: services.map((service) => ({
     "@type": "Offer",

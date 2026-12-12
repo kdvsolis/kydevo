@@ -65,5 +65,5 @@ export const faqs = [
   { q: "Who owns the code?", a: "You do, once it is paid for. This is written into the agreement." },
   { q: "I am not technical. Is that a problem?", a: "No. Describe what should happen in your own words and I will translate it into a plan you can read." },
   { q: "Can you work on software someone else built?", a: "Yes. I start by reviewing it, then tell you what can be kept and what needs to change." },
-  { q: "Do we need to meet in person?", a: "No. I work remotely, with calls and demos online. I speak English and Filipino." },
+  { q: "Do we need to meet in person?", a: "No. I work remotely, with calls and demos online. I work in English." },
 ];
