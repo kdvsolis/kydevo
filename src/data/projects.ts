@@ -129,7 +129,7 @@ export const projects: Project[] = [
     tone: "brass",
     title: "FitRewards",
     kind: "In production",
-    context: "Virtue Vision · 2024 – present · Live in New Zealand and Australia",
+    context: "ETG · 2024 – present · Live in New Zealand and Australia",
     summary: "A fitness rewards platform where workouts and steps become tokens members redeem with retail partners.",
     job: "A rewards product only works if the activity is real and the tokens can be spent with brands people already know.",
     result: "Live in New Zealand and Australia. Members redeem tokens with 30+ partners, including Reebok, HelloFresh, New Balance, and Coffee Club. A .NET MAUI app syncs Apple Health and Google Fit, with personalised recommendations through the OpenAI API.",
