@@ -9,7 +9,10 @@ Next.js (App Router) and TypeScript. All pages are static, with no database or A
 ## Deploy to Vercel
 1. Push this folder to a GitHub repository.
 2. In Vercel: Add New, Project, import the repository, Deploy (default settings).
-3. After adding your domain, set the environment variable `NEXT_PUBLIC_SITE_URL` (for example `https://yourdomain.com`) and redeploy.
+3. In the Vercel project, open **Analytics** and enable Web Analytics.
+4. After adding your domain, set the environment variable `NEXT_PUBLIC_SITE_URL` (for example `https://yourdomain.com`) and redeploy.
+
+The app includes Vercel Web Analytics. Traffic data is available in the Vercel project dashboard to people with access to that project; it is not shown on the public website.
 
 ## Where things live
     src/data/        text, services, projects, links (edit these first)
