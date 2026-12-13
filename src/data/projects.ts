@@ -126,6 +126,7 @@ export const projects: Project[] = [
   },
   {
     slug: "fitrewards",
+    image: "/work/Fitrewards.svg",
     tone: "brass",
     title: "FitRewards",
     kind: "In production",
@@ -147,6 +148,7 @@ export const projects: Project[] = [
   {
     slug: "virbac",
     tone: "pine",
+    image: "/work/virbac.svg",
     title: "Virbac Japan",
     kind: "In production",
     context: "TVO · 2020 – 2022 · In production in Japan",
